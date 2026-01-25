@@ -43,15 +43,15 @@ namespace VersionCSharp
                         nivel = "Ouro";
                         Console.WriteLine($"O Herói de nome **{heroi.Nome}**, está no nível **{nivel}**");
                         break;
-                    case >= 7000 and < 8500:
+                    case >= 7000 and < 8000:
                         nivel = "Platina";
                         Console.WriteLine($"O Herói de nome **{heroi.Nome}**, está no nível **{nivel}**");
                         break;
-                    case >= 8501 and < 12599:
+                    case >= 8001 and < 9000:
                         nivel = "Ascendente";
                         Console.WriteLine($"O Herói de nome **{heroi.Nome}**, está no nível **{nivel}**");
                         break;
-                    case >= 12601 and < 14999:
+                    case >= 9001 and < 10000:
                         nivel = "Imortal";
                         Console.WriteLine($"O Herói de nome **{heroi.Nome}**, está no nível **{nivel}**");
                         break;               
